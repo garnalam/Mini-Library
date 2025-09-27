@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Inter', 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #f6f8fb;
+  background-color: #070b1a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --surface-01: rgba(17, 22, 43, 0.88);
+  --surface-02: rgba(27, 31, 56, 0.76);
+  --surface-03: rgba(45, 52, 86, 0.48);
+  --accent-amber: linear-gradient(135deg, #f9d976 0%, #f39f86 100%);
+  --accent-teal: linear-gradient(135deg, #3cd9c8 0%, #1488cc 100%);
+  --accent-lilac: linear-gradient(135deg, #c471f5 0%, #fa71cd 100%);
+  --accent-rose: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+  --accent-slate: linear-gradient(135deg, #83a4d4 0%, #b6fbff 100%);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --text-muted: rgba(240, 244, 255, 0.64);
+  --nav-height: 88px;
+  --shell-padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% -10%, rgba(91, 109, 255, 0.35), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(214, 79, 255, 0.32), transparent 50%),
+    linear-gradient(180deg, #050712 0%, #090d1f 60%, #02030b 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
